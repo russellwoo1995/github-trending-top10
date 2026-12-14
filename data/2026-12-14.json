@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14 09:19:42 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "totalStars": 11733,
+      "todayStars": 1646,
+      "forks": 1518,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "rank": 2,
+      "repo": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "totalStars": 211996,
+      "todayStars": 1316,
+      "forks": 12786,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "rank": 3,
+      "repo": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "totalStars": 39094,
+      "todayStars": 1059,
+      "forks": 2783,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "rank": 4,
+      "repo": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "totalStars": 87048,
+      "todayStars": 820,
+      "forks": 6390,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9935415?s=40&v=4",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "rank": 5,
+      "repo": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "totalStars": 94179,
+      "todayStars": 604,
+      "forks": 14957,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/996596?s=40&v=4",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "rank": 6,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "totalStars": 271671,
+      "todayStars": 576,
+      "forks": 62442,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "rank": 7,
+      "repo": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "totalStars": 40205,
+      "todayStars": 202,
+      "forks": 2773,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "rank": 8,
+      "repo": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "totalStars": 4214,
+      "todayStars": 134,
+      "forks": 540,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48166553?s=40&v=4",
+      "url": "https://github.com/abhinavxd/libredesk"
+    },
+    {
+      "rank": 9,
+      "repo": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "totalStars": 53418,
+      "todayStars": 83,
+      "forks": 6448,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/178829317?s=40&v=4",
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "rank": 10,
+      "repo": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "totalStars": 49073,
+      "todayStars": 67,
+      "forks": 8204,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65760973?s=40&v=4",
+      "url": "https://github.com/shiyu-coder/Kronos"
+    }
+  ],
+  "languages": [
+    "Go",
+    "JavaScript",
+    "Python",
+    "Rust",
+    "TypeScript"
+  ]
+}
