@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25 15:31:27 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "totalStars": 211878,
+      "todayStars": 3035,
+      "forks": 13764,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "rank": 2,
+      "repo": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "totalStars": 12588,
+      "todayStars": 1669,
+      "forks": 1076,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/145064993?s=40&v=4",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "rank": 3,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "totalStars": 170637,
+      "todayStars": 1251,
+      "forks": 17770,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "rank": 4,
+      "repo": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "totalStars": 111360,
+      "todayStars": 1051,
+      "forks": 18402,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
+      "url": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "rank": 5,
+      "repo": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "totalStars": 10495,
+      "todayStars": 986,
+      "forks": 978,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "rank": 6,
+      "repo": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "totalStars": 9638,
+      "todayStars": 560,
+      "forks": 606,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/352363009?s=40&v=4",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "rank": 7,
+      "repo": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "totalStars": 102161,
+      "todayStars": 450,
+      "forks": 14863,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
+      "url": "https://github.com/hacksider/Deep-Live-Cam"
+    },
+    {
+      "rank": 8,
+      "repo": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "totalStars": 60975,
+      "todayStars": 444,
+      "forks": 4713,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/254839944?s=40&v=4",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "rank": 9,
+      "repo": "anthropics/sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "language": "TypeScript",
+      "totalStars": 8504,
+      "todayStars": 435,
+      "forks": 762,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/278458262?s=40&v=4",
+      "url": "https://github.com/anthropics/sandbox-runtime"
+    },
+    {
+      "rank": 10,
+      "repo": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "totalStars": 129547,
+      "todayStars": 422,
+      "forks": 16830,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/514052?s=40&v=4",
+      "url": "https://github.com/earendil-works/pi"
+    }
+  ],
+  "languages": [
+    "Go",
+    "JavaScript",
+    "Python",
+    "TypeScript"
+  ]
+}
